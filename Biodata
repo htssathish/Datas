@@ -9,6 +9,23 @@
 
     <h2>Bio</h2>
     <p>
+        Hello! My name is John Doe. I am a software developer who enjoys
+        creating websites, developing applications, and learning new
+        technologies. My hobbies include coding, reading, and traveling.
+    </p>
+
+</body>
+</html><!DOCTYPE html>
+<html>
+<head>
+    <title>Name and Bio</title>
+</head>
+<body>
+
+    <h1>John Doe</h1>
+
+    <h2>Bio</h2>
+    <p>
         Hello! My name is John Doe. I am a web developer who enjoys
         creating websites and learning new technologies. My hobbies
         include reading, coding, and traveling.
